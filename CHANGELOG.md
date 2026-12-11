@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.4 - 2026-12-11
+
+- Added an opt-in **Xiaomi fine paper** texture style: finer single-scale grain, no fiber layer, and grain kept at a fixed fraction of the palette's grain amount. Paper grain remains the default, and every saved texture setting, palette and Style Settings identifier is unchanged.
+- Kept the development dependency chain on the security-patched minimatch (CVE-2026-140006 / GHSA-c859-jr93-m5j4, merged upstream in December 2026); `npm audit` reports zero vulnerabilities. No runtime or distributed code changed.
+- Added browser regression tests for texture pointer-event isolation, desktop/mobile texture stacking behind note content, and the new preset's additive, palette-aware behavior.
+- Verified the theme with Style Settings 1.0.9 and Tasks 8.7.0 in native Obsidian 1.15.1 (1,168 color/UI checks, zero renderer errors, zero contrast failures). The 1.8.3 Android toolbar and iOS file drawer fixes are preserved with their existing regression tests.
+- Documented that Xiaomi's native reading mode performs system-level display processing this theme cannot reproduce; the preset approximates its matte paper feel only.
+
 ## 1.8.3 - 2026-11-16
 
 - On iOS, file and folder names in the left drawer follow Obsidian’s preferred text size, with a 16 px minimum.
