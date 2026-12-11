@@ -1,7 +1,7 @@
 # Eye Safe Writer
 
 Warm paper surfaces, quiet chrome, and eight light/dark palettes for Obsidian.
-Version **1.8.3** requires **Obsidian 1.13.0 or later**.
+Version **1.8.4** requires **Obsidian 1.13.0 or later**.
 
 ![Eye Safe Writer in Obsidian, light mode](screenshot.png)
 
@@ -49,6 +49,7 @@ Saved text size, line height, line width, and Obsidian font overrides take prece
 - **Clear navigation:** prevents intentional chrome/inactive-pane dimming.
 - **Enhanced contrast:** strengthens subdued text and reveals navigation, inactive panes, and paragraphs; it disables texture. Prefer this if you need consistently visible controls.
 - **Calm / No dimming:** readable defaults. **Deep focus**, custom opacity values, and **Paragraph focus** intentionally reduce contrast away from the current area. Hover or keyboard interaction reveals controls. Previously saved opacity values remain effective; reset them or enable Enhanced contrast if navigation remains too faint after updating.
+- **Paper texture:** grain, fine dust, linen weave, speckles, diagonal fibers, or none, with grain amount, fiber amount, grain scale and fiber spacing sliders, under **Style Settings → Eye Safe Writer → Paper texture → Texture type**. The optional **Xiaomi fine paper** style is the closest built-in match to Xiaomi's paper reading feel — finer grain and no fiber layer; pair it with the warm Salvia palette. It is a CSS approximation of the matte paper look, not Xiaomi's system-level display processing.
 - **Active writing line** and **Flat editor background:** optional, off by default.
 - Manual color overrides are optional and can reduce the tested contrast. Only one legacy palette snippet should be enabled at a time; prefer the built-in palette selector.
 - Links are underlined by default so color is not their only cue. Explicitly saved **Clean** links retain their previous no-underline appearance; this preference reduces non-color link identification. Enhanced Contrast restores underlines.

@@ -36,7 +36,7 @@ Prefer native Obsidian variables and low-specificity selectors. Do not reset inh
 
 The official Stylelint configuration checks the generated concatenation once (including cross-module ordering) and every snippet. Concatenation tests cover the modules without duplicate lint reports. No correctness rules are globally disabled. Configuration narrowly recognizes native `HyperMD-*`/CodeMirror classes and custom elements, and targets **Electron 39+**, including older installers that load newer Obsidian app packages. Five declaration-local comments document doiuse's unrelated multicolumn warnings for supported print pagination. The Community scanner can still report those advisories because it ignores inline comments.
 
-The `multimatch → minimatch` override addresses GHSA-g3hv-75wg-m249 in the compatibility linter's development dependency chain. A regression test checks the `minimatch.match()` API used by that consumer. Do not remove the override without checking `npm audit` and the official linter.
+The `multimatch → minimatch` override addresses GHSA-g3hv-75wg-m249 and GHSA-c859-jr93-m5j4 (CVE-2026-140006) in the compatibility linter's development dependency chain; the pin tracks the first patched release (11.0.8+) and is currently 11.0.10, merged upstream via PR #11/#12. A regression test checks the `minimatch.match()` API used by that consumer. Do not remove or downgrade the override without checking `npm audit` and the official linter.
 
 ## Automated test scope
 
