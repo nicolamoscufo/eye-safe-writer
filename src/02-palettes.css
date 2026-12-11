@@ -1189,3 +1189,20 @@ body.eye-safe-texture-none:not(.eye-safe-no-texture) .workspace-leaf-content[dat
 body.eye-safe-texture-none:not(.eye-safe-no-texture) .workspace-leaf-content[data-type="markdown"]::after {
   display: none;
 }
+
+/* Optional Xiaomi-inspired fine paper: finer, lower-clump noise and no
+   visible fibers, the reading-sheet feel of Xiaomi's paper mode without its
+   system-level display processing. Opt-in only; the Paper grain default and
+   every palette's own texture balance are unchanged, and no palette surface
+   color is repainted. Pair with the warm Salvia palette for the closest
+   match. Screen rendering is identical to the other texture styles. */
+body.eye-safe-texture-xiaomi:not(.eye-safe-no-texture) .workspace-leaf-content[data-type="markdown"]::before {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='0.42'/%3E%3C/svg%3E");
+  background-size: var(--paper-grain-size) var(--paper-grain-size);
+  mix-blend-mode: var(--paper-grain-blend);
+  opacity: calc(var(--paper-grain-opacity) * 0.75);
+}
+
+body.eye-safe-texture-xiaomi:not(.eye-safe-no-texture) .workspace-leaf-content[data-type="markdown"]::after {
+  display: none;
+}
